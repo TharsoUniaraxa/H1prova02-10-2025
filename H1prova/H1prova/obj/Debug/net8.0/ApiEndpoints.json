@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "H1prova.Controllers.ProjetosController",
+    "Method": "RegistrarProjeto",
+    "RelativePath": "api/Projetos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "projeto",
+        "Type": "H1prova.Models.Projeto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "H1prova.Controllers.ProjetosController",
+    "Method": "ListarProjetos",
+    "RelativePath": "api/Projetos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "H1prova.Controllers.VisitasController",
+    "Method": "RegistrarVisita",
+    "RelativePath": "api/Visitas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "visita",
+        "Type": "H1prova.Models.Visita",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "H1prova.Controllers.VisitasController",
+    "Method": "ObterVisitasPorProjeto",
+    "RelativePath": "api/Visitas/{numeroProjeto}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numeroProjeto",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
